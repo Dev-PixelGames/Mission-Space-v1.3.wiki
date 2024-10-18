@@ -1,0 +1,3 @@
+Welcome to the Mission-Space-v1.3 wiki!
+
+Project description. • Spaceship Control & Physics: Utilizes Rigidbody physics for smooth, realistic spaceship movement. Players can accelerate, decelerate, and control the ship’s direction with precision. • Dynamic Camera System: A camera dynamically follows the spaceship, adapting to its movement. Players can adjust the angle and direction using mouse input. • Customizable Speed Mechanics: Players can control speed for fast travel or precise maneuvering in tight spaces. • Environmental Effects & Skybox • Asset Integration: High-quality 3D models of spaceships and planets created in Blender.
